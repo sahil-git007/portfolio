@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sahil Sahoo | Developer Portfolio</title>
+<meta name="description" content="Portfolio of Sahil Sahoo, student at GH Raisoni College of Engineering and builder of LabTrack.">
+<style>
+:root{--bg:#f7f8fc;--card:#fff;--text:#141a2e;--muted:#57607a;--line:#e2e5f0;--accent:#4f46e5;--on:#fff}
+[data-theme=dark]{--bg:#0c0f1a;--card:#141929;--text:#e9ebf5;--muted:#9aa3bf;--line:#252c44;--accent:#8b85ff;--on:#0c0f1a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;color:var(--text);font-size:1.15rem}
+.links{display:flex;gap:24px;align-items:center}
+.links a{color:var(--muted)}
+.links a.active,.links a:hover{color:var(--accent)}
+button{font:inherit;cursor:pointer;background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:8px 14px}
+#menu{display:none}
+.hero{padding:96px 0 72px}
+h1{font-size:clamp(2.3rem,7vw,4.2rem);line-height:1.1;letter-spacing:-.03em}
+h2{font-size:1.8rem;margin-bottom:20px}
+.type{color:var(--accent);min-height:1.7em;font-size:1.35rem;font-weight:600;margin:14px 0}
+.lead{color:var(--muted);max-width:560px}
+.btn{display:inline-block;padding:11px 20px;border-radius:10px;border:1px solid var(--line);margin:24px 10px 0 0;font-weight:600}
+[hidden]{display:none!important}
+.btn.main{background:var(--accent);color:var(--on);border-color:var(--accent)}
+section{padding:56px 0}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.card p{color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tag{font-size:.82rem;border:1px solid var(--line);border-radius:99px;padding:3px 12px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 12px}
+.tabs button[aria-pressed=true]{background:var(--accent);color:var(--on);border-color:var(--accent)}
+.featured{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px}
+.featured ul{padding-left:20px;min-height:110px}
+.reveal{opacity:0;transform:translateY(24px);transition:.6s}
+.reveal.show{opacity:1;transform:none}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}
+@media(max-width:700px){
+ #menu{display:block}
+ .links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--card);padding:18px;border-bottom:1px solid var(--line)}
+ .links.open{display:flex}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+ <a class="logo" href="#home">Sahil<span style="color:var(--accent)">.</span></a>
+ <div class="links" id="links">
+  <a href="#about">Skills</a><a href="#education">Education</a><a href="#project">LabTrack</a><a href="#repos">Repositories</a><a href="#contact">Contact</a>
+  <button id="theme" type="button">Theme</button>
+ </div>
+ <button id="menu" type="button" aria-expanded="false">Menu</button>
+</nav></div></header>
+
+<main class="wrap">
+<div class="hero" id="home">
+ <h1>Hi, I'm <span data-name>Sahil Sahoo</span>.</h1>
+ <p class="type" id="type" aria-live="off"></p>
+ <p class="lead">Student at GH Raisoni College of Engineering. I build practical web applications that solve real problems, from the server to the screen.</p>
+ <a class="btn main" href="#project">See my work</a>
+ <a class="btn" href="https://github.com/sahil-git007" target="_blank" rel="noopener">GitHub profile</a>
+</div>
+
+<section id="about" class="reveal">
+ <h2>Skills</h2>
+ <div class="grid">
+  <div class="card"><h3>Frontend</h3><p>Interfaces built without heavy frameworks.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div></div>
+  <div class="card"><h3>Backend</h3><p>Server logic, sessions and access control.</p><div class="tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">scrypt hashing</span></div></div>
+  <div class="card"><h3>Data and features</h3><p>Lightweight storage and scanning workflows.</p><div class="tags"><span class="tag">JSON storage</span><span class="tag">QR codes</span><span class="tag">Git</span></div></div>
+ </div>
+</section>
+
+<section id="education" class="reveal">
+ <h2>Education</h2>
+ <div class="card"><h3>GH Raisoni College of Engineering</h3><p>Currently studying</p></div>
+</section>
+
+<section id="project" class="reveal">
+ <h2>Featured project: LabTrack</h2>
+ <div class="featured">
+  <p>A full-stack lab equipment tracking system with sign-in, QR code scanning and data kept separate for each college code.</p>
+  <div class="tabs" id="tabs">
+   <button type="button" data-k="features" aria-pressed="true">Features</button>
+   <button type="button" data-k="roles" aria-pressed="false">User roles</button>
+   <button type="button" data-k="security" aria-pressed="false">Access and security</button>
+  </div>
+  <ul id="panel"></ul>
+  <a class="btn main" href="https://github.com/sahil-git007/lab-track-dev" target="_blank" rel="noopener">View source</a>
+ </div>
+</section>
+
+<section id="repos" class="reveal">
+ <h2>Repositories</h2>
+ <p class="lead" id="status">Loading from GitHub…</p>
+ <div class="tabs" id="filters"></div>
+ <div class="grid" id="list"></div>
+</section>
+
+<section id="contact" class="reveal">
+ <h2>Let's connect</h2>
+ <p class="lead">Open to hearing about projects and opportunities.</p>
+ <a class="btn main" id="mail" hidden>Email me</a>
+ <a class="btn" id="linkedin" target="_blank" rel="noopener" hidden>LinkedIn</a>
+ <a class="btn" href="https://github.com/sahil-git007" target="_blank" rel="noopener">GitHub</a>
+</section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> <span data-name>Sahil Sahoo</span></div></footer>
+
+<script>
+// EDIT THESE
+const CONFIG = {
+  name: "Sahil Sahoo",
+  email: "",      // e.g. "you@example.com"
+  linkedin: "",   // full profile URL
+  github: "sahil-git007",
+  roles: ["Web Developer", "Node.js Builder", "Creator of LabTrack"]
+};
+
+const $ = s => document.querySelector(s);
+const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
+
+document.querySelectorAll("[data-name]").forEach(e => e.textContent = CONFIG.name);
+$("#year").textContent = new Date().getFullYear();
+if (CONFIG.email) { $("#mail").href = "mailto:" + CONFIG.email; $("#mail").hidden = false; }
+if (CONFIG.linkedin) { $("#linkedin").href = CONFIG.linkedin; $("#linkedin").hidden = false; }
+
+// Theme
+let saved; try { saved = localStorage.getItem("theme"); } catch {}
+const setTheme = t => document.documentElement.dataset.theme = t;
+setTheme(saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
+$("#theme").onclick = () => {
+  const t = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  setTheme(t); try { localStorage.setItem("theme", t); } catch {}
+};
+
+// Mobile menu
+const toggle = open => { $("#links").classList.toggle("open", open); $("#menu").setAttribute("aria-expanded", open); };
+$("#menu").onclick = () => toggle(!$("#links").classList.contains("open"));
+document.querySelectorAll("#links a").forEach(a => a.onclick = () => toggle(false));
+
+// Typing effect
+if (matchMedia("(prefers-reduced-motion: reduce)").matches) $("#type").textContent = CONFIG.roles[0];
+else {
+  let r = 0, i = 0, d = 1;
+  (function tick() {
+    const word = CONFIG.roles[r];
+    i += d; $("#type").textContent = word.slice(0, i);
+    let wait = d > 0 ? 80 : 40;
+    if (i === word.length) { d = -1; wait = 1600; }
+    else if (i === 0) { d = 1; r = (r + 1) % CONFIG.roles.length; }
+    setTimeout(tick, wait);
+  })();
+}
+
+// LabTrack tabs
+const INFO = {
+  features: ["Add and remove equipment; checked-out items can't be removed", "Generate and scan QR codes", "Report maintenance issues", "Keep a usage log"],
+  roles: ["Student", "Lab In-Charge", "Owner, with a Manage Users tab"],
+  security: ["Registration and login", "Passwords hashed with scrypt", "Sessions expire after 7 days", "Data isolated by college code"]
+};
+const show = k => $("#panel").replaceChildren(...INFO[k].map(t => el("li", t)));
+show("features");
+$("#tabs").onclick = e => {
+  const k = e.target.dataset.k; if (!k) return;
+  [...$("#tabs").children].forEach(b => b.setAttribute("aria-pressed", b === e.target));
+  show(k);
+};
+
+// Live repositories
+function render(repos) {
+  $("#list").replaceChildren(...repos.map(r => {
+    const c = el("div", "", "card"), a = el("a", "Open repository →");
+    a.href = r.html_url; a.target = "_blank"; a.rel = "noopener";
+    const tags = el("div", "", "tags");
+    if (r.language) tags.append(el("span", r.language, "tag"));
+    tags.append(el("span", "Updated " + new Date(r.updated_at).toLocaleDateString(undefined, {month:"short", year:"numeric"}), "tag"));
+    c.append(el("h3", r.name), el("p", r.description || "No description yet."), tags, a);
+    return c;
+  }));
+}
+fetch(`https://api.github.com/users/${CONFIG.github}/repos?sort=updated&per_page=100`)
+  .then(res => { if (!res.ok) throw new Error(res.status); return res.json(); })
+  .then(data => {
+    const repos = data.filter(r => !r.fork);
+    if (!repos.length) throw new Error("empty");
+    $("#status").textContent = "Live from GitHub, most recently updated first.";
+    const langs = ["All", ...new Set(repos.map(r => r.language).filter(Boolean))];
+    if (langs.length > 2) langs.forEach((l, n) => {
+      const b = el("button", l); b.type = "button"; b.setAttribute("aria-pressed", n === 0);
+      b.onclick = () => {
+        [...$("#filters").children].forEach(x => x.setAttribute("aria-pressed", x === b));
+        render(l === "All" ? repos : repos.filter(r => r.language === l));
+      };
+      $("#filters").append(b);
+    });
+    render(repos);
+  })
+  .catch(() => {
+    $("#status").replaceChildren("Couldn't load the list right now. ", Object.assign(el("a", "Browse on GitHub"), {href: `https://github.com/${CONFIG.github}?tab=repositories`}));
+  });
+
+// Scroll reveal and active nav link
+const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add("show")), {threshold: .05});
+document.querySelectorAll(".reveal").forEach(s => io.observe(s));
+const spy = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) document.querySelectorAll("#links a").forEach(a => a.classList.toggle("active", a.hash === "#" + e.target.id));
+}), {rootMargin: "-40% 0px -55% 0px"});
+document.querySelectorAll("section").forEach(s => spy.observe(s));
+</script>
+</body>
+</html>
